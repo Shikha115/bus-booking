@@ -1,0 +1,48 @@
+{
+  "name": "bus-booking-system",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node dist/server.js",
+    "build": "tsc && tsc-alias",
+    "dev": "nodemon --watch src --ext ts,json --exec \"npm run dev:exec\" --delay 1000",
+    "dev:exec": "npm run build && npm run start",
+    "clear": "rm -rf dist",
+    "seed": "npm run build && node dist/config/seed.js"
+  },
+  "keywords": [
+    "bus",
+    "booking",
+    "backend",
+    "nodejs",
+    "express",
+    "typescript",
+    "mongodb",
+    "jwt",
+    "bcrypt",
+    "cors"
+  ],
+  "author": "Shikha jain",
+  "license": "ISC",
+  "description": "Backend for bus booking system using Node.js, Express, TypeScript, MongoDB, JWT, bcrypt, and CORS.",
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "tsc-alias": "^1.8.10"
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/mongoose": "^5.11.96",
+    "@types/node": "^24.5.2",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.2",
+    "nodemon": "^3.1.10",
+    "typescript": "^5.9.2"
+  }
+}
